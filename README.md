@@ -1,0 +1,1 @@
+A clean, responsive front page template inspired by the official website of S.I.W.S. College (siwscollege.edu.in). Built using HTML, CSS, and optionally PHP or ASP.NET Razor syntax. This template replicates the structure and design feel of the SIWS homepage and includes sections for hero banner, programs, admissions, NSS/NCC highlights, contact form, and footer.
